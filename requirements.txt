@@ -1,0 +1,13 @@
+# Route Planner Project Dependencies
+# Install with: pip install -r requirements.txt
+
+# Jupyter notebook support
+ipykernel>=7.1.0
+nbformat>=4.2.0
+
+# Graph data structures
+networkx>=3.0
+
+# Interactive visualizations
+plotly>=5.0
+

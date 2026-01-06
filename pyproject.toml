@@ -1,0 +1,12 @@
+[project]
+name = "implement-route-planner"
+version = "0.1.0"
+description = "A* search algorithm implementation for route planning"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "nbformat>=4.2.0",
+    "networkx>=3.0",
+    "plotly>=5.0",
+]
